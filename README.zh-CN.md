@@ -2,6 +2,14 @@
 
 [English](README.md)
 
+[**下载 IP Bar 1.0 通用版 DMG**](https://github.com/soqt/ip-bar/releases/download/v1.0/IP-Bar-1.0-universal.dmg) · macOS 14 及以上 · 支持 Apple 芯片和 Intel Mac
+
+打开 DMG，把 **IP Bar** 拖入「应用程序」，推出磁盘映像后从「应用程序」启动。无需安装开发工具。
+
+1.0 版采用本地临时签名，未经 Apple 公证，首次打开时可能被 macOS 拦截。请先查看[发布说明与 SHA-256 校验值](https://github.com/soqt/ip-bar/releases/tag/v1.0)，并参考 [Apple 官方说明](https://support.apple.com/zh-cn/102445)。
+
+## 使用方法
+
 原生 macOS 菜单栏应用，从左到右显示网络出口所在国家或地区的旗帜、公网 IP 和城市。国家或地区未知时显示 🌐。点击菜单栏可以复制 IP、查看地区和运营商、立即重测或退出。应用只在菜单栏运行，不显示 Dock 图标。
 
 首次打开会根据系统语言偏好选择英文或简体中文。点击「Language → 简体中文」或「语言 → English」可立即切换，应用会记住选择。

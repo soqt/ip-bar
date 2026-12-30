@@ -2,13 +2,21 @@
 
 [简体中文](README.zh-CN.md)
 
+[**Download IP Bar 1.0 for Mac (.dmg)**](https://github.com/soqt/ip-bar/releases/download/v1.0/IP-Bar-1.0-universal.dmg) · macOS 14+ · Apple silicon and Intel
+
 IP Bar shows your public IP address, country or region flag, and approximate city in the macOS menu bar. It runs without a Dock icon.
 
 **Example**　🇺🇸 192.0.2.12 · Los Angeles
 
 Click the address to copy it, refresh the lookup, or inspect the network behind it. Hover for a quick summary. IP Bar checks again when your Mac wakes, when the network changes, and about every five minutes.
 
-## Install from source
+## Install the DMG
+
+Open the disk image, drag **IP Bar** into **Applications**, then eject the image and launch the app from Applications. No developer tools are required.
+
+Version 1.0 has an ad hoc signature and has not been notarized by Apple. macOS may block the first launch. Check the [release notes and SHA-256](https://github.com/soqt/ip-bar/releases/tag/v1.0) and review [Apple’s guidance](https://support.apple.com/en-us/102445) before opening it.
+
+## Build from source
 
 You need macOS 14 or later and a Swift 6 toolchain. Quit any running copy before updating.
 
@@ -20,6 +28,8 @@ open "$HOME/Applications/IP Bar.app"
 ```
 
 The build script signs the app locally. Running `./build.sh` without a destination writes to `.build/IP Bar.app`. Use a local destination outside cloud-synced folders to avoid extra Finder metadata.
+
+## Menu controls
 
 - **Language** follows your preferred supported language on first launch. Choose **Language → English** or **语言 → 简体中文** to switch immediately. The app remembers your selection.
 - **Open at Login** starts IP Bar when you sign in. Quitting the app leaves that setting unchanged.
